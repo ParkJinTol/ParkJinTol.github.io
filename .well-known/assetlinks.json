@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.parkjintol.uricalendar",
+    "sha256_cert_fingerprints": ["13:58:57:C6:1E:DD:52:94:29:AD:A5:80:92:27:3D:CC:5C:57:4A:FF:FD:B8:F8:46:BF:A5:A9:DB:E9:9F:D9:F7"]
+  }
+}]
